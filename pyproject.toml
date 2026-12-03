@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "squatwatch"
+version = "1.0.0"
+description = "find lookalike domains of yours that someone already registered: typos, homoglyphs, bitflips and tld swaps"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "byx" }]
+requires-python = ">=3.9"
+keywords = ["typosquatting", "phishing", "domains", "homoglyph", "brand-protection", "osint", "security", "dns"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+squatwatch = "squatwatch.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/byx051/squatwatch"
+Source = "https://github.com/byx051/squatwatch"
+Issues = "https://github.com/byx051/squatwatch/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

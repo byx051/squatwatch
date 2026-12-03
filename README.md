@@ -1,8 +1,8 @@
 # squatwatch
 
 <p>
-  <a href="https://pypi.org/project/squatwatch/"><img src="https://img.shields.io/pypi/v/squatwatch?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
-  <a href="https://pypi.org/project/squatwatch/"><img src="https://img.shields.io/pypi/pyversions/squatwatch?style=flat-square&labelColor=000&color=222" alt="python"></a>
+  <a href="https://pypi.org/project/squatwatch-cli/"><img src="https://img.shields.io/pypi/v/squatwatch-cli?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/squatwatch-cli/"><img src="https://img.shields.io/pypi/pyversions/squatwatch-cli?style=flat-square&labelColor=000&color=222" alt="python"></a>
   <a href="https://github.com/byx051/squatwatch/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/byx051/squatwatch/ci.yml?style=flat-square&labelColor=000&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/badge/dependencies-0-222?style=flat-square&labelColor=000" alt="zero dependencies">
   <img src="https://img.shields.io/github/license/byx051/squatwatch?style=flat-square&labelColor=000&color=222" alt="license">
@@ -11,7 +11,7 @@
 find the lookalike domains of yours that someone already registered. typos, homoglyphs, bitflips, tld swaps. the ones that can receive email go to the top, because that is what a phishing campaign needs.
 
 ```bash
-pip install squatwatch
+pip install squatwatch-cli
 ```
 
 ## use
